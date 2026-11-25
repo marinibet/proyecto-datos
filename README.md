@@ -1,6 +1,6 @@
 # Análisis de las categorías de mora
 
-Equipo E__ · Análisis de Datos Intermedio · Estud-IA (Capa 2)
+Patricia-Analisis de datos-basico · Estud-IA (Capa 2)
 
 ## Brief v1
 
